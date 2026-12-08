@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://hamza3489.github.io/cw06",
+  "homepage": "https://hamza3489.github.io/CW06",
   "scripts": {
     "start": "vite",
     "dev": "vite",

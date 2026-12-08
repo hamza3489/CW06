@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react';
 // to treat JSX inside .js files under src/ as valid.
 export default defineConfig({
   // GitHub Pages serves the app from /cw06/, so built asset paths must start there.
-  base: '/cw06/',
+  base: '/CW06/',
   plugins: [react({ include: /\.(js|jsx)$/ })],
   esbuild: {
     loader: 'jsx',
